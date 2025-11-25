@@ -1,1 +1,1 @@
-# Java_lb2
+Repository for the second Java project(Graph) by Kanukova M.
